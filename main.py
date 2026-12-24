@@ -3,10 +3,15 @@
 import os
 from pathlib import Path
 
+# The joke flips blame into mercy: the router saw the dreaded phrase
+# coming and spared everyone, so the drop reads as kindness, not failure.
 ENTRY = (
     "I didn't drop your call. I saw your boss freeze mid-'per my last "
     "email' and chose mercy for both of us."
 )
+
+# Bounty cap is 160 characters; fail loudly rather than submit over-length.
+assert len(ENTRY) <= 160, len(ENTRY)
 
 
 def main() -> None:
